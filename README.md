@@ -1,40 +1,33 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:0C0A09&height=200&section=header&text=dlzk&fontSize=72&fontColor=E7E5E4&fontAlignY=45&animation=fadeIn&stroke=F59E0B&strokeWidth=1" width="100%" />
+  <a href="https://dlzk.is-a.dev/"><img src="./assets/header.svg" width="100%" alt="dlzk" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=1400&color=78716C&center=true&vCenter=true&width=420&lines=full-stack;ts+%2F%2F+next+%2F%2F+nest;curitiba%2C+br;" />
-</p>
-
-<p align="center">
-  <a href="https://dlzk.is-a.dev/"><img src="https://img.shields.io/badge/-dlzk.is--a.dev-000000?style=flat-square&labelColor=000000&color=000000" /></a>
-  <a href="https://linkedin.com/in/delazzari"><img src="https://img.shields.io/badge/-in-000000?style=flat-square&logo=linkedin&logoColor=78716C" /></a>
-  <a href="mailto:joaopedrodelazzari2@gmail.com"><img src="https://img.shields.io/badge/-@-000000?style=flat-square&logo=gmail&logoColor=78716C" /></a>
-</p>
-
-<br>
-
-```
-~/work
-├── tiempo
-├── jurua-connect
-└── ████████
-
-~/side
-├── easyop
-├── worknow
-├── 1milhao
-└── quattromed
-```
-
-<br>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nestjs,nodejs,postgres,redis,supabase,docker,nginx,solidity,linux&theme=dark&perline=12" />
+  <a href="https://dlzk.is-a.dev/"><img src="https://img.shields.io/badge/dlzk.is--a.dev-0C0A09?style=for-the-badge&logo=vercel&logoColor=F59E0B" /></a>
+  <a href="https://linkedin.com/in/delazzari"><img src="https://img.shields.io/badge/linkedin-0C0A09?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Y1OUUwQiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM2VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" /></a>
+  <a href="mailto:joaopedrodelazzari2@gmail.com"><img src="https://img.shields.io/badge/mail-0C0A09?style=for-the-badge&logo=gmail&logoColor=F59E0B" /></a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0C0A09,100:000000&height=90&section=footer" width="100%" />
+  <a href="https://github.com/DeLazzari808"><img src="./assets/terminal.svg" width="100%" alt="terminal" /></a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/DeLazzari808"><img src="https://skillicons.dev/icons?i=ts,nextjs,react,nestjs,nodejs,postgres,redis,supabase,docker,nginx,solidity,linux&theme=dark&perline=12" alt="stack" /></a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/DeLazzari808">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeLazzari808/DeLazzari808/output/snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DeLazzari808/DeLazzari808/output/snake-light.svg" />
+      <img alt="snake" src="https://raw.githubusercontent.com/DeLazzari808/DeLazzari808/output/snake-dark.svg" />
+    </picture>
+  </a>
 </p>
