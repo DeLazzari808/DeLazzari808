@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="270" viewBox="0 0 850 270">
   <style>
     .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; }
-    .p { fill: #F59E0B; }
-    .c { fill: #E7E5E4; }
-    .o { fill: #78716C; }
-    .k { fill: #FBBF24; }
-    .t { fill: #57534E; font-size: 12px; }
+    .p { fill: #FAFAFA; }
+    .c { fill: #E5E5E5; }
+    .o { fill: #737373; }
+    .k { fill: #D4D4D4; }
+    .t { fill: #525252; font-size: 12px; }
     .ln { opacity: 0; animation: show .01s forwards; }
     .type { animation: type .9s steps(24) forwards; }
     .bar { animation: bar 2.2s 5.4s steps(28) forwards; }
-    .cur { fill: #F59E0B; opacity: 0; animation: show .01s 8.2s forwards, blink 1s 8.2s steps(1) infinite; }
+    .cur { fill: #FAFAFA; opacity: 0; animation: show .01s 8.2s forwards, blink 1s 8.2s steps(1) infinite; }
     @keyframes show { to { opacity: 1; } }
     @keyframes type { from { width: 0; } to { width: 420px; } }
     @keyframes bar { from { width: 0; } to { width: 252px; } }
@@ -22,12 +22,12 @@
     <clipPath id="t4"><rect class="type" x="0" y="0" width="0" height="270" style="animation-delay:7.2s"/></clipPath>
   </defs>
 
-  <rect x="0.5" y="0.5" width="849" height="269" rx="10" fill="#0C0A09" stroke="#292524"/>
-  <rect x="0.5" y="0.5" width="849" height="34" rx="10" fill="#1C1917"/>
-  <rect x="0.5" y="24" width="849" height="11" fill="#1C1917"/>
-  <circle cx="22" cy="18" r="5.5" fill="#44403C"/>
-  <circle cx="40" cy="18" r="5.5" fill="#44403C"/>
-  <circle cx="58" cy="18" r="5.5" fill="#F59E0B"/>
+  <rect x="0.5" y="0.5" width="849" height="269" rx="10" fill="#0A0A0A" stroke="#262626"/>
+  <rect x="0.5" y="0.5" width="849" height="34" rx="10" fill="#171717"/>
+  <rect x="0.5" y="24" width="849" height="11" fill="#171717"/>
+  <circle cx="22" cy="18" r="5.5" fill="#404040"/>
+  <circle cx="40" cy="18" r="5.5" fill="#404040"/>
+  <circle cx="58" cy="18" r="5.5" fill="#FAFAFA"/>
   <text class="mono t" x="425" y="22" text-anchor="middle">dlzk@arch — ~</text>
 
   <g class="mono" transform="translate(28 0)">
@@ -39,8 +39,8 @@
 
     <g clip-path="url(#t3)"><text x="0" y="190"><tspan class="p">❯ </tspan><tspan class="c">./ship --quiet</tspan></text></g>
     <text class="ln o" x="0" y="214" style="animation-delay:4.8s">[</text>
-    <rect class="ln" x="11" y="203" width="252" height="13" fill="#1C1917" style="animation-delay:4.8s"/>
-    <rect class="bar" x="11" y="203" width="0" height="13" fill="#F59E0B"/>
+    <rect class="ln" x="11" y="203" width="252" height="13" fill="#171717" style="animation-delay:4.8s"/>
+    <rect class="bar" x="11" y="203" width="0" height="13" fill="#FAFAFA"/>
     <text class="ln o" x="268" y="214" style="animation-delay:4.8s">]</text>
     <text class="ln k" x="290" y="214" style="animation-delay:7.0s">ok</text>
 
