@@ -51,7 +51,7 @@
     <line class="line" x1="75" y1="172" x2="775" y2="172" stroke="#FAFAFA" stroke-width="1"/>
 
     <g class="mono meta fade">
-      <text x="28" y="34">// 25.42°S 49.27°W</text>
+      <text x="28" y="34">// UTC−3</text>
       <text x="822" y="34" text-anchor="end">FULL-STACK</text>
       <text x="28" y="206">TS · NEXT · NEST</text>
       <text x="808" y="206" text-anchor="end">ONLINE</text>
